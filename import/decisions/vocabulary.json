@@ -1,0 +1,85 @@
+{
+  "decisions": [
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Depot",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/655395-depots-r20261210203159.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210203159: the cited page states it.",
+      "term": "Depot"
+    },
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Dispatch",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/622825-dispatch-r20261210203159.md"
+        }
+      ],
+      "limitations": [
+        "content/ACC/622825-dispatch-r20261210203159.md: unconverted jira at line 17"
+      ],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210203159: the cited page states it.",
+      "term": "Dispatch"
+    },
+    {
+      "ambiguityResolutions": [
+        {
+          "ambiguity": "a-5",
+          "decision": "Hub means a large depot that serves a region; the routing usage names the same place in its routing role."
+        }
+      ],
+      "decisionReference": "vocabulary/Hub",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/655395-depots-r20261210203159.md"
+        },
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/753737-routing-r20261210203159.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210203159: the cited page states it.",
+      "term": "Hub"
+    },
+    {
+      "ambiguityResolutions": [],
+      "decisionReference": "vocabulary/Region",
+      "evidenceBasis": [
+        {
+          "lines": [
+            15,
+            15
+          ],
+          "path": "content/ACC/655417-regions-r20261210203159.md"
+        }
+      ],
+      "limitations": [],
+      "rationale": "Accepted by the owner team in B82 rehearsal r20261210203159: the cited page states it.",
+      "term": "Region"
+    }
+  ],
+  "exportRevision": "58afda42ef4c4f7ed727e8a66675f22df36be7ea",
+  "phase": "Vocabulary",
+  "schemaVersion": 1
+}
