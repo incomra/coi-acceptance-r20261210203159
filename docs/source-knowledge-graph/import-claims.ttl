@@ -1,0 +1,70 @@
+@prefix : <https://ontology.example/coi-acceptance-r20261210203159#> .
+@prefix kit: <https://ontology-kit.dev/schema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+:assertion-c-1 a kit:GraphAssertion ;
+    kit:basis kit:direct ;
+    kit:evidence :evidence-c-1-1 ;
+    kit:object :node-region ;
+    kit:relationship :example-forward ;
+    kit:subject :node-depot .
+
+:coverage-import-content a kit:GraphCoverage ;
+    kit:pathSelector "content/**" ;
+    kit:priority 100 ;
+    kit:status kit:covered .
+
+:evidence-c-1-1 a kit:GraphEvidence ;
+    kit:blobId "a4f00648fb0ba7c75e8f8cc395f8dadace675097" ;
+    kit:endLine 15 ;
+    kit:path "content/ACC/655417-regions-r20261210203159.md" ;
+    kit:role kit:role-selected-document ;
+    kit:startLine 15 .
+
+:example-forward a kit:GraphRelationshipDefinition ;
+    rdfs:comment "Test relationship for consumers' acceptance runs: a change to the subject may affect the object. Division relationship: https://github.com/jamiemitchellconsultants/division-ontology#example-forward" .
+
+:node-depot a kit:GraphNode ;
+    kit:denotes :Depot ;
+    kit:kind kit:concept ;
+    rdfs:label "Depot" .
+
+:node-region a kit:GraphNode ;
+    kit:denotes :Region ;
+    kit:kind kit:concept ;
+    rdfs:label "Region" .
+
+:refresh-19398cce1594 a kit:GraphRefreshRecord ;
+    kit:blobId "a4f00648fb0ba7c75e8f8cc395f8dadace675097" ;
+    kit:path "content/ACC/655417-regions-r20261210203159.md" ;
+    kit:reviewOutcome kit:graph-updated .
+
+:refresh-54e7c64b0366 a kit:GraphRefreshRecord ;
+    kit:blobId "f647f0694dce043541e7f9cd6c52b4c07e584870" ;
+    kit:path "content/ACC/655395-depots-r20261210203159.md" ;
+    kit:reviewOutcome kit:no-fact-change .
+
+:refresh-5563c9e238ab a kit:GraphRefreshRecord ;
+    kit:blobId "adf585dfc4a36b7698a68c887706a4b1f715db19" ;
+    kit:path "content/manifest.json" ;
+    kit:reviewOutcome kit:no-fact-change .
+
+:refresh-632f7de722cf a kit:GraphRefreshRecord ;
+    kit:blobId "61b8af67523bd4da11058477f4cb37fc52a04637" ;
+    kit:path "content/ACC/753737-routing-r20261210203159.md" ;
+    kit:reviewOutcome kit:no-fact-change .
+
+:refresh-6d2815da6dea a kit:GraphRefreshRecord ;
+    kit:blobId "bf4518643b256e85a241fd09d79b85e3f8423596" ;
+    kit:path "content/ACC/655439-disaster-recovery-r20261210203159.md" ;
+    kit:reviewOutcome kit:no-fact-change .
+
+:refresh-97fe76dfc212 a kit:GraphRefreshRecord ;
+    kit:blobId "6d02e553ff692ef4de44629b9b8186b503d6f753" ;
+    kit:path "content/ACC/688162-fleet-handbook-r20261210203159.md" ;
+    kit:reviewOutcome kit:no-fact-change .
+
+:refresh-bef47e497119 a kit:GraphRefreshRecord ;
+    kit:blobId "2575971ebe0ce0efd7fd52597cf8745056bfb244" ;
+    kit:path "content/ACC/622825-dispatch-r20261210203159.md" ;
+    kit:reviewOutcome kit:no-fact-change .
